@@ -1,5 +1,5 @@
 {
- "note": "ARI between document assignments of runs that differ only in the seed (seeds 42-46, 10 pairs per setting). Table 3 of the paper uses documents assigned in both runs (BERTopic outliers excluded); all_documents treats outliers as one extra cluster.",
+ "note": "ARI between document assignments of runs that differ only in the seed (seeds 42-46, 10 pairs per setting). Table 2 of the paper (last column) uses documents assigned in both runs (BERTopic outliers excluded); all_documents treats outliers as one extra cluster.",
  "settings": {
   "LDA": {
    "all_documents": {
