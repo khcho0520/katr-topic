@@ -1,0 +1,78 @@
+{
+ "run_id": "bertopic_7883ee230172_s46",
+ "experiment_id": "rev_k10",
+ "corpus_hash": "5e4387964021",
+ "corpus_name": "bigkinds_2026-01_3개월",
+ "regime": "headlines",
+ "model_name": "bertopic",
+ "config": {
+  "name": "bertopic",
+  "display_name": "BERTopic (K=10, mcs=301)",
+  "n_topics": 10,
+  "umap_n_neighbors": 15,
+  "umap_n_components": 5,
+  "min_cluster_size": 301,
+  "calculate_probabilities": false,
+  "assign_outliers": false,
+  "__config_class__": "BERTopicConfig"
+ },
+ "config_hash": "7883ee230172",
+ "seed": 46,
+ "metrics": {
+  "coherence_emb": 0.585174274497723,
+  "separation": 0.1956859827041626,
+  "silhouette": 0.01549207791686058,
+  "silhouette_noise": 0.0031851204112172127,
+  "npmi": 0.16637749165712656,
+  "diversity": 0.95,
+  "coverage": 0.9945662077762868,
+  "n_topics_found": 2.0,
+  "topic_size_std": 29589.5,
+  "topic_size_min": 428.0,
+  "topic_size_max": 59607.0,
+  "runtime_sec": 90.42909874999896,
+  "nmi": 0.0024114352199524278,
+  "ari": 0.00027985798500694146,
+  "purity": 0.28999750145748315,
+  "label_coverage": 0.9945662077762868,
+  "n_label_classes": 4.0
+ },
+ "topics": {
+  "0": {
+   "label": "별세, 이해찬, 부고, 총리",
+   "keywords": [
+    "별세",
+    "이해찬",
+    "부고",
+    "총리",
+    "빈소",
+    "조문",
+    "대통령",
+    "눈물",
+    "향년",
+    "베트남"
+   ],
+   "size": 428
+  },
+  "1": {
+   "label": "트럼프, 이란, 대통령, ai",
+   "keywords": [
+    "트럼프",
+    "이란",
+    "대통령",
+    "ai",
+    "정부",
+    "경찰",
+    "서울",
+    "속보",
+    "한국",
+    "의혹"
+   ],
+   "size": 59607
+  }
+ },
+ "created_at": "2026-09-13T21:42:45",
+ "status": "done",
+ "error": "",
+ "paper_label": "BERTopic"
+}
