@@ -14,7 +14,7 @@ Streamlit 실험 플랫폼.
 ## 실행
 
 ```bash
-cd /Volumes/project/TopicNew
+cd katr-topic
 .venv/bin/streamlit run app.py
 ```
 
@@ -77,8 +77,7 @@ cd /Volumes/project/TopicNew
 
 **`katr_core`** — **제안 모델 KATR 최종형**(Keyphrase-Anchored Topic Refinement, core/models/katr_model.py):
 UMAP+문서 클러스터링(BERTopic 구조) + 센트로이드 재할당 + 코어 문서 c-TF-IDF 키워드 + LLM 라벨,
-전수 커버리지 내장. 실측(3개월 12만 건, K=20): BERTopic-full과 coherence·purity 동률,
-재현 안정성 ARI +0.16 우세 / `katr`(α=0.6 앵커) `katr_noanchor`(α=1 대조군) — ablation 짝 /
+전수 커버리지 내장. 결과는 논문과 `README.md` 참조 / `katr`(α=0.6 앵커) `katr_noanchor`(α=1 대조군) — ablation 짝 /
 `bertopic` `bertopic_full`(아웃라이어 전수할당 — 커버리지 교란 제거) `lda` `nmf` — 베이스라인 /
 `qualit_paper`(논문 재현) `qualit_joint`(QualIT 계열 실측 최고) — 참조 모델.
 그 외 ablation 변형(hdbscan/ctfidf/percentile/llm_verify/refine 등)은 페이지 2 폼에서 수동 구성
@@ -106,4 +105,4 @@ runs/        실험 기록 JSON (gitignore)
 
 - Python 3.11 (`.venv`), 의존성은 `requirements.txt`
 - `OLLAMA_HOSTS` 환경변수로 멀티호스트 폴백 (쉼표 구분, 첫 번째 우선 — 예: Tailscale MacBook → localhost)
-- 참고 구현: `/Volumes/project/MCPanal` '토픽모델링 검증' 기능 (로직 이식, 의존성 없음)
+- 참고 구현: MCPanal '토픽모델링 검증' 기능 (로직 이식, 의존성 없음)
